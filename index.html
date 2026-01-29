@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منصة فندي نوفل | الجدلية (مستوى متقدم)</title>
+    <style>
+        :root {
+            --primary: #1a237e; /* نيلي غامق - وقار الفلسفة */
+            --accent: #c2185b; /* أحمر داكن - للنقد والصراع */
+            --success: #1b5e20; /* أخضر - للتركيب والحل */
+            --bg: #f5f5f5;
+            --text: #212121;
+            --paper: #ffffff;
+            --border: #e0e0e0;
+        }
+
+        body {
+            font-family: 'Amiri', 'Traditional Arabic', serif; /* خط عربي كلاسيكي للمقالات */
+            background-color: var(--bg);
+            color: var(--text);
+            margin: 0;
+            padding: 0;
+            line-height: 2;
+            font-size: 18px;
+        }
+
+        /* تنسيق العنوان */
+        header {
+            background: linear-gradient(45deg, var(--primary), #283593);
+            color: white;
+            padding: 30px;
+            text-align: center;
+            border-bottom: 5px solid var(--accent);
+        }
+        header h1 { margin: 0; font-size: 2.2em; }
+        header p { font-size: 1.1em; opacity: 0.9; margin-top: 10px; }
+
+        .container {
+            max-width: 1100px;
+            margin: 30px auto;
+            padding: 0 15px;
+            display: grid;
+            gap: 30px;
+        }
+
+        /* البطاقات */
+        .section-card {
+            background: var(--paper);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            overflow: hidden;
+        }
+
+        .section-header {
+            padding: 15px 25px;
+            background: #e8eaf6;
+            border-bottom: 2px solid var(--primary);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .section-header h2 {
+            margin: 0;
+            color: var(--primary);
+            font-size: 1.4em;
+        }
+
+        .methodology-tag {
+            background: var(--primary);
+            color: white;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.8em;
+            font-weight: bold;
+        }
+
+        .content-body {
+            padding: 25px;
+        }
+
+        /* تقسيم المحتوى: يمين منهجية - يسار تطبيق */
+        .split-view {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr; /* مساحة أكبر للتطبيق */
+            gap: 25px;
+        }
+
+        @media (max-width: 850px) {
+            .split-view { grid-template-columns: 1fr; }
+        }
+
+        /* تنسيق النصوص */
+        .rule-box {
+            background: #fff8e1;
+            border-right: 4px solid #ffb300;
+            padding: 15px;
+            font-size: 0.9em;
+            margin-bottom: 15px;
+        }
+
+        .essay-text {
+            text-align: justify;
+            margin-bottom: 15px;
+        }
+
+        .quote {
+            background: #f3e5f5;
+            border-right: 4px solid var(--accent);
+            padding: 10px 15px;
+            margin: 10px 0;
+            font-style: italic;
+            font-weight: bold;
+            color: #4a148c;
+        }
+
+        .philosopher {
+            display: block;
+            margin-top: 5px;
+            font-size: 0.85em;
+            color: #666;
+            text-align: left;
+        }
+
+        /* العناوين الداخلية */
+        h3 {
+            color: var(--accent);
+            border-bottom: 1px dashed #ccc;
+            padding-bottom: 5px;
+            margin-top: 0;
+        }
+
+        .highlight { font-weight: bold; color: var(--primary); }
+        
+        /* أزرار التفاعل */
+        details {
+            margin-bottom: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+        summary {
+            padding: 10px;
+            cursor: pointer;
+            background: #fafafa;
+            font-weight: bold;
+        }
+        details[open] summary { background: #e3f2fd; }
+        .details-content { padding: 15px; }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>الموسوعة الفلسفية | الطالب فندي نوفل</h1>
+        <p>المنهجية الجدلية المتقدمة (طريقة الأستاذ هواري & الأستاذ عادل مقرود)</p>
+    </header>
+
+    <div class="container">
+
+        <div class="section-card">
+            <div class="section-header">
+                <h2>1. طرح المشكلة (المقدمة)</h2>
+                <span class="methodology-tag">4 نقاط</span>
+            </div>
+            <div class="content-body split-view">
+                <div>
+                    <h3>⚙️ القواعد المنهجية الصارمة</h3>
+                    <div class="rule-box">
+                        <strong>1. المدخل الوظيفي (الإطار العام):</strong> ابدأ بلمحة تاريخية أو تعريف شامل للموضوع (لا تبدأ مباشرة بالسؤال).<br>
+                        <strong>2. المسار (العناد الفلسفي):</strong> يجب استخدام عبارات دالة على الصراع: "تباينت المواقف"، "حدث جدال"، "انقسم المفكرون".<br>
+                        <strong>3. ضبط المشكلة (السؤال):</strong> إعادة صياغة السؤال بإحكام لغوي يبرز التناقض (هل... أم...).
+                    </div>
+                </div>
+                <div>
+                    <h3>📝 التطبيق: قيمة الفلسفة</h3>
+                    <div class="essay-text">
+                        لقد ميز الله سبحانه وتعالى الإنسان بملكة العقل، التي تدفعه دائماً لطلب المعرفة وكشف المجهول، وهو ما يعرف بـ <strong>"الفلسفة"</strong> أو حب الحكمة. وقد تربعت الفلسفة لقرون طويلة على عرش المعارف باعتبارها "أم العلوم". <br>
+                        إلا أنه في العصر الحديث، وبعد انفصال العلوم عنها وتحقيقها لنتائج باهرة، <strong>ثار جدال فلسفي حاد</strong> بين التيارات الفكرية: حيث ذهب أنصار النزعة العلمية والوضعية إلى اعتبار الفلسفة مرحلة بدائية يجب تجاوزها، بينما أصر أنصار النزعة العقلية والوجودية على بقاء قيمتها.<br>
+                        وأمام هذا <strong>التعارض</strong>، نطرح الإشكال التالي: <span class="highlight">هل التقدم العلمي يلغي الحاجة إلى الفلسفة؟ أم أن للإنسان حاجة دائمة للتفلسف مهما تطور العلم؟</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-card">
+            <div class="section-header">
+                <h2>2. محاولة حل المشكلة - الجزء الأول</h2>
+                <span class="methodology-tag">الأطروحة + النقد</span>
+            </div>
+            <div class="content-body split-view">
+                <div>
+                    <h3>⚙️ المنهجية: الأطروحة (القضية)</h3>
+                    <p>يجب عرض الموقف + المسلمات + الحجج + الأقوال + الأمثلة.</p>
+                    <div class="rule-box">
+                        <strong>نصيحة الأستاذ هواري:</strong> ابدأ بعبارة "يرى عدد من الفلاسفة والمفكرين، وعلى رأسهم [اسم الفيلسوف] أن..."
+                    </div>
+                    <details>
+                        <summary>كيف تبني الحجة؟</summary>
+                        <div class="details-content">
+                            لا تذكر الحجة فقط، بل اشرحها. استخدم: "لأن..."، "والدليل على ذلك...". نوع بين حجج واقعية (من الحياة) وعلمية وتاريخية.
+                        </div>
+                    </details>
+                </div>
+                <div>
+                    <h3>📝 الموقف الأول: الفلسفة لا قيمة لها (النزعة الوضعية)</h3>
+                    <p class="essay-text">
+                        يرى أنصار هذا الاتجاه، ومن أبرزهم <strong>أوغيست كونت</strong> و <strong>غوبلو</strong> وبعض العلماء المعاصرين مثل <strong>ستيفن هوكينج</strong>، أن الفلسفة لم تعد لها قيمة، ويجب أن تحل محلها العلوم.
+                    </p>
+                    
+                    <h4>📌 الحجج والبراهين:</h4>
+                    <ul>
+                        <li><strong>الحجة التاريخية (قانون الأحوال الثلاث لكونت):</strong> الفكر البشري تطور من المرحلة اللاهوتية (الخرافة) إلى الميتافيزيقية (الفلسفة) وأخيراً وصل للمرحلة الوضعية (العلم). الفلسفة هي "طفولة العقل البشري" وقد نضجنا الآن.</li>
+                        <li><strong>الحجة النفعية (البرجماتية):</strong> العلم يقدم منفعة مادية ملموسة (طب، مواصلات، إنترنت)، بينما الفلسفة غارقة في تجريدات لا تطعم خبزاً.</li>
+                        <li><strong>حجة اليقين:</strong> الرياضيات والفيزياء تقدم حقائق يقينية (لغة الأرقام)، بينما الفلسفة تعدد للمذاهب وتناقض دائم.</li>
+                    </ul>
+
+                    <div class="quote">
+                        "الفلسفة ماتت، لأنها لم تواكب تطورات العلم الحديث، لقد أصبح العلماء هم حملة شعلة الاكتشاف."
+                        <span class="philosopher">- ستيفن هوكينج (الفيزيائي)</span>
+                    </div>
+                    <div class="quote">
+                        "على الفكر البشري أن يتخلى عن البحث في الأسباب القصوى (الفلسفة) ويكتفي بالقوانين (العلم)."
+                        <span class="philosopher">- أوغيست كونت</span>
+                    </div>
+
+                    <h4 style="color: var(--accent);">⚠️ نقد ومناقشة الأطروحة:</h4>
+                    <p class="essay-text">
+                        صحيح أن العلم حقق الرفاهية، <strong>لكن</strong> هذا الموقف ركز على الجانب المادي للإنسان وأهمل الجانب الروحي والنفسي. العلم سلاح ذو حدين (قنبلة نووية، استنساخ) وهو بحاجة إلى "أخلاق" لتوجهه، والأخلاق مبحث فلسفي لا علمي.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-card">
+            <div class="section-header">
+                <h2>3. محاولة حل المشكلة - الجزء الثاني</h2>
+                <span class="methodology-tag">نقيض الأطروحة + النقد</span>
+            </div>
+            <div class="content-body split-view">
+                <div>
+                    <h3>⚙️ المنهجية: نقيض الأطروحة</h3>
+                    <p>عرض موقف الخصوم بنفس القوة والدقة.</p>
+                    <div class="rule-box">
+                        <strong>نصيحة الأستاذ مقرود:</strong> لا تجعل النقيض مجرد رد فعل، بل ابنِه كموقف قائم بذاته له أسسه المنطقية القوية.
+                    </div>
+                </div>
+                <div>
+                    <h3>📝 الموقف الثاني: الفلسفة ضرورة حتمية</h3>
+                    <p class="essay-text">
+                        بخلاف ما سبق، يرى أنصار الاتجاه العقلي والوجودي (ديكارت، برغسون، راسل، كارل ياسبرز) أن الفلسفة جوهر الوجود الإنساني ولا يمكن الاستغناء عنها.
+                    </p>
+                    
+                    <h4>📌 الحجج والبراهين:</h4>
+                    <ul>
+                        <li><strong>حجة التميز الإنساني:</strong> الإنسان حيوان "متفلسف" بطبعه، الأسئلة حول (الموت، المصير، السعادة) تفرض نفسها على كل عقل، والهروب منها مستحيل.</li>
+                        <li><strong>حجة المنهج:</strong> العلم نفسه قائم على أسس فلسفية. العلماء يستخدمون "المنطق" و"الفرضية" و"الاستقراء"، وكلها مباحث فلسفية (الإبستيمولوجيا).</li>
+                        <li><strong>وظيفة النقد:</strong> الفلسفة هي التي تمنعنا من قبول الأفكار الجاهزة والخرافات، إنها "حصانة العقل".</li>
+                    </ul>
+
+                    <div class="quote">
+                        "إن حضارة كل أمة إنما تقاس بقدرة ناسها على التفلسف تفلسفاً صحيحاً."
+                        <span class="philosopher">- رينيه ديكارت</span>
+                    </div>
+                    <div class="quote">
+                        "الفلسفة لا تعطينا حلولاً نهائية، ولكن قيمتها في الأسئلة التي تطرحها لتوسيع آفاقنا."
+                        <span class="philosopher">- برتراند راسل</span>
+                    </div>
+
+                    <h4 style="color: var(--accent);">⚠️ نقد ومناقشة النقيض:</h4>
+                    <p class="essay-text">
+                        لا ننكر أهمية الفلسفة، <strong>لكن</strong> بعض الفلاسفة جعلوها مجرد تلاعب بالألفاظ وسفسطة فارغة، وانعزلوا في أبراج عاجية بعيداً عن واقع الناس المؤلم ومشاكلهم الاقتصادية.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-card" style="border-top: 5px solid var(--success);">
+            <div class="section-header">
+                <h2>4. التركيب (التوفيق/التهذيب)</h2>
+                <span class="methodology-tag">مرحلة حاسمة</span>
+            </div>
+            <div class="content-body split-view">
+                <div>
+                    <h3>⚙️ المنهجية: صياغة التركيب</h3>
+                    <p>هنا تظهر شخصية الطالب. هل تجمع؟ أم ترجح؟</p>
+                    <div class="rule-box">
+                        في مقالة "العلم والفلسفة"، الحل المنطقي دائماً هو <strong>التكامل</strong>. تجنب القول "كلاهما صحيح" وسكت، بل اشرح "كيف" يتكاملان.
+                    </div>
+                </div>
+                <div>
+                    <h3>📝 التركيب: علاقة تكامل وظيفي</h3>
+                    <p class="essay-text">
+                        من خلال الموقفين السابقين، نصل إلى نتيجة توفيقية. لا ينبغي النظر للعلاقة بين العلم والفلسفة كعلاقة إقصاء، بل هي علاقة <strong>تكامل وتداخل</strong>.<br>
+                        - <strong>العلم</strong> يهتم بالوسائل وبالعالم المادي (الفيزياء).<br>
+                        - <strong>الفلسفة</strong> تهتم بالغايات وبالعالم القيمي (الميتافيزيقا والأخلاق).<br>
+                        وكما قال "أينشتاين": الأحكام العلمية لا تخبرنا كيف يجب أن نتصرف. لذا، العالم يحتاج للفيلسوف ليرشده، والفيلسوف يحتاج للعالم ليستمد منه الواقعية.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="section-card">
+            <div class="section-header">
+                <h2>5. حل المشكلة (الخاتمة)</h2>
+                <span class="methodology-tag">4 نقاط</span>
+            </div>
+            <div class="content-body">
+                <div class="rule-box" style="margin-bottom: 20px;">
+                    <strong>شروط الخاتمة الجيدة:</strong> أن تكون استنتاجاً منطقياً لما سبق + إجابة مباشرة عن السؤال + قول مأثور نهائي.
+                </div>
+                <h3>📝 الخاتمة النهائية للمقالة:</h3>
+                <p class="essay-text">
+                    ختاماً، نستنتج أن القول بانتهاء دور الفلسفة هو قول متسرع ينفيه الواقع. فمهما تطور العلم وتراكمت المعارف، تظل الفلسفة <strong>حاجة ملحة للفكر الإنساني</strong>. إنها الوعي الذي يرافق العلم حتى لا يتحول إلى أداة دمار. 
+                    إن قيمة الفلسفة لا تقاس بالنتائج المادية، بل بقدرتها على إيقاظ العقل وتحريره. وعليه، فإن الفلسفة والعلم "شريكان" في بناء الحضارة، وكما قيل:
+                    <br><br>
+                    <strong style="text-align:center; display:block; color:var(--primary); font-size:1.2em;">"العلم بلا فلسفة أعمى، والفلسفة بلا علم عرجاء."</strong>
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+    <footer style="text-align: center; padding: 20px; color: #777; font-size: 0.8em;">
+        تم اعداد وفق المعايير البيداغوجية لوزارة التربية الوطنية الجزائرية - بكالوريا 2026 <br>
+        إعداد خاص للطالب: فندي نوفل
+    </footer>
+
+</body>
+</html>
